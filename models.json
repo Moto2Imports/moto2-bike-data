@@ -7,6 +7,10 @@
     },
     {
       "make": "Honda",
+      "model": "NR750"
+    },
+    {
+      "make": "Honda",
       "model": "RVF400"
     },
     {
@@ -251,6 +255,10 @@
         "max": 1600000
       },
       "engine_cc": 250
+    },
+    {
+      "make": "Kawasaki",
+      "model": "ZX-7RR"
     },
     {
       "make": "Kawasaki",
