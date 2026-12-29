@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T20:11:53.704802",
-  "totalBikes": 259,
+  "lastUpdated": "2026-12-29T17:27:58.115610",
+  "totalBikes": 260,
   "bikes": [
     {
       "id": "honda-nr750-2039048554",
@@ -5292,6 +5292,39 @@
       },
       "inspectionNotes": "Engine: — engine: noise large rust many; cover: scratch rust many; oil leaks: head . under; radiator: rust; cab: rust | Electro: — key: 1; meter: scratch . inside discoloration; turn signal: scratch; light: rust; brake  lamp: scratch; mirror: scratch many; muffler: rust large scratch; exhaust pipe: rust large | Exterior: — upper: modification; under: painting crack; seat: cover crack; tail: scratch; back  fender: scratch; screen: scratch | Front: — outer .: scratch rust; inner: rust; stem: rust many; steering wheel: scratch; wheel: scratch many rust; brake: rust; tire: crack | Rear: — shock: rust many; Swing Arm: scratch rust many; wheel: scratch many rust; brake: rust . disk replacement is required | Chassis: — main  frame: rust many; down  tube: scratch many rust many paint .; step: scratch rust many; stand: rust large scratch",
       "url": "https://auc.koscom-trade.com/bike-2039058144.htm"
+    },
+    {
+      "id": "honda-cb400-2039076111",
+      "make": "Honda",
+      "model": "CB400",
+      "year": 1993,
+      "hasTitle": true,
+      "vin": "Unknown",
+      "mileage": 0,
+      "price": 0,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039076111",
+      "engine": 0,
+      "status": "available",
+      "photos": [],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/052520270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/052520270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039076111.htm"
     },
     {
       "id": "honda-shadow1100-classic-2039067590",
