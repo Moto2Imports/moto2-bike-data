@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T17:28:20.952825",
-  "totalBikes": 260,
+  "lastUpdated": "2027-01-01T17:36:14.824521",
+  "totalBikes": 272,
   "bikes": [
     {
       "id": "honda-nr750-2039048554",
@@ -5945,6 +5945,46 @@
       "url": "https://auc.koscom-trade.com/bike-2039058499.htm"
     },
     {
+      "id": "honda-shadow750-2039521298",
+      "make": "Honda",
+      "model": "SHADOW750",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "RC44-1450174",
+      "mileage": 8024,
+      "price": 120000,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039521298",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mtv5WoRlsI9o0rpkGICantF4JQZtgbLq8-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mtv5WoRlsI9oa5nysHgGNf7yexoPqnqCQ-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mtv5WoRlsI9oaHlMeFVdd1y3JdObAz6Pz-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mtv5WoRlsI9obkk11EzJCLZxdUdxKKL3i-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mtv5WoRlsI9obXidMDeg3xr2IACTUWqf2-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mtv5WoRlsI9ocAgryBSMsiSwdh3g696rK-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/539720270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/539720270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039521298.htm"
+    },
+    {
       "id": "honda-cb750-2039067150",
       "make": "Honda",
       "model": "CB750",
@@ -6008,6 +6048,46 @@
       },
       "inspectionNotes": "Engine: — engine: rust paint is peeling .. idling defect; cover: scratch rust; radiator: fins dent; cab: rust | Electro: — key: 2; meter: scratch rust; turn signal: scratch rust defect . stay crack; light: scratch rust installation defectiveness; brake  lamp: scratch defect; mirror: scratch rust; muffler: scratch rust many after market; exhaust pipe: rust large after market | Exterior: — side: scratch . tab crack; tanker: scratch dent small many .... gas leak; seat: worn crack; tail: scratch missing .. bar rust; front  fender: scratch; back  fender: scratch | Front: — outer .: rust large scratch oil leaks sticker crack; inner: rust; stem: rust large; steering wheel: bend rust . lever scratch bend . grip after market; wheel: scratch rust many; brake: dragging rust | Rear: — shock: after market oil leaks; Swing Arm: scratch rust many; chain: rust . case scratch; wheel: scratch rust many; brake: rust . disk .. replacement is required . hose after market | Chassis: — main  frame: scratch rust; down  tube: scratch many rust; stopper: dent small; seat rail: scratch rust; step: scratch rust; stand: scratch rust many",
       "url": "https://auc.koscom-trade.com/bike-2039067150.htm"
+    },
+    {
+      "id": "honda-cb400sfv-1-2039076578",
+      "make": "Honda",
+      "model": "CB400SFV-1",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "NC39-1005430",
+      "mileage": 34103,
+      "price": 100000,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039076578",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mAgNGgx1Gw17Uo7PhS4E7KS8wYvyF5f79-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mAgNGgx1Gw17V2644QIawwjC2EUUPfUiR-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mAgNGgx1Gw17VE4gPPmGWhL7wlkgZrzvA-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mAgNGgx1Gw17Wh2uBO2dm4cB22JD0DeIj-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mAgNGgx1Gw17WTZInMFJLOE6vI9ZjOTV3-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mAgNGgx1Gw17XwXW0LkgbA6A1oylu1z8L-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/036020270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/036020270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039076578.htm"
     },
     {
       "id": "honda-shadow400-2039069745",
@@ -6203,6 +6283,71 @@
       },
       "inspectionNotes": "Engine: — engine: .. defect idling defect all paint defect . accelerator after market; cover: all paint defect; radiator: rust; cab: air cleaner scratch after market | Electro: — key: after market; meter: after market; turn signal: scratch many after market; light: scratch defect all paint defect; battery: defect; brake  lamp: after market; mirror: lack of; muffler: scratch large after market; exhaust pipe: scratch after market | Exterior: — side: scratch large after market; tanker: scratch large .... gas leak large; seat: crack many after market; tail: lack of; front  fender: lack of; back  fender: scratch after market | Front: — outer .: scratch all paint defect; stem: all paint defect; steering wheel: scratch after market . lever shave . switch after market; wheel: dent large all paint defect; brake: disk ..; tire: crack replacement is required | Rear: — shock: rust; Swing Arm: all paint defect . stay .. many; chain: case lack of; wheel: all paint defect; tire: crack | Chassis: — main  frame: hole all paint defect . cover lack of; down  tube: scratch large all paint defect . stay ..; stopper: dent large; seat rail  absolutely .step: scratch large bend all paint defect; stand: bend",
       "url": "https://auc.koscom-trade.com/bike-2039076085.htm"
+    },
+    {
+      "id": "honda-vtr1000sp-2039076976",
+      "make": "Honda",
+      "model": "VTR1000SP",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "Unknown",
+      "mileage": 3387,
+      "price": 0,
+      "currency": "JPY",
+      "condition": 4,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039076976",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmKOr45bf8I9MMsHBGMRraf-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmLrpgQ0TE8UegXo23X47mY-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmM5nuC9yaxFFLs5qp8eLzH-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmMHlIo8cGXr8fWKPLhqqMq-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmNkjWa6RdncyKrrf8rC6Z0-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmNXi0W5vJMY1eW8EtBNLbS-7",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_010_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_010_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_010_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_010_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_050_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_050_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_050_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_050_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_030_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_030_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_030_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_030_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_020_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_020_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_020_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_020_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_040_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_040_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_040_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_040_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_060_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_060_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_060_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/006920270106_060_04.jpg",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mB17Y32gD8LmOAgnI4agcJrJqO4PLZqoB-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/006920270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/006920270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 4,
+        "frame": 5,
+        "engine": 4,
+        "electro": 3,
+        "exterior": 3,
+        "front": 4,
+        "rear": 4
+      },
+      "inspectionNotes": "Engine: — engine: rust large smoke; cover: rust; radiator: rust many | Electro: — key: 1; meter: is replaced; turn signal: defect; battery: defect; brake  lamp: after market; mirror: scratch; muffler: after market; exhaust pipe: rust | Exterior: — upper: scratch; under: scratch; tanker: scratch dent . inside rust large discoloration; seat: worn not mounted properly; back  fender: lack of; screen: scratch | Front: — outer .: scratch sticker crack oil leaks small; inner: rust small; stem: rust . top bridge scratch; steering wheel: end scratch . lever scratch; wheel: scratch many rust; brake: dragging; tire: .. replacement is required | Rear: — shock: rust many; Swing Arm: rust discoloration; chain: rust; wheel: scratch rust | Chassis: — main  frame: rust; step: scratch after market; stand: scratch",
+      "url": "https://auc.koscom-trade.com/bike-2039076976.htm"
     },
     {
       "id": "honda-cb400sfv-1-2039067630",
@@ -6879,6 +7024,46 @@
       },
       "inspectionNotes": "Check listing for detailed inspection notes",
       "url": "https://auc.koscom-trade.com/bike-2039076293.htm"
+    },
+    {
+      "id": "honda-x4ld-2039075019",
+      "make": "Honda",
+      "model": "X4LD",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "SC38-1210998",
+      "mileage": 12894,
+      "price": 120000,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-08",
+      "auctionHouse": "BDS Kansai",
+      "auctionLot": "2039075019",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4mpbe6R1uSqyAtZulCpTraXfXEoSufSXTgemwLY69-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4mpbe6R1uSqyAtZulCpTrNVtJD4oU2ksnWDIGXDhR-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4mpbe6R1uSqyAtZulCpTsqTHvBHVjMLWSD45R0iuA-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4mpbe6R1uSqyAtZulCpTt4RVhAmrJydrnjsr2kXHj-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4mpbe6R1uSqyAtZulCpTtGQ04z1Y0jEVRZRNbwCU3-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4mpbe6R1uSqyAtZulCpTujOmPxFuz67qmGh0lIi7L-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270108/movie_engine/513320270108_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270108/movie_engine/513320270108_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039075019.htm"
     },
     {
       "id": "honda-vtr1000f-2039074859",
@@ -8084,6 +8269,39 @@
       },
       "inspectionNotes": "Engine: — engine: rust many is replaced .. defect . plug cord after market . accelerator after market; cover: scratch rust ..; oil leaks: left under; radiator: rust many . fins dent many; cab: after market . air cleaner scratch; clutch: noise large | Electro: — key: 1. number; meter: rust after market; turn signal: scratch after market; light: after market; brake  lamp: scratch after market; mirror: scratch after market; muffler: scratch many paint is peeling after market; exhaust pipe: scratch rust many after market | Exterior: — side: scratch; tanker: scratch dent small many paint is peeling . inside rust many; tail: scratch . tab crack missing .; front  fender: scratch; back  fender: lack of | Front: — outer .: rust large ..; inner: rust; stem: rust large is replaced . bearing defect; steering wheel: rust after market . pohs . after market; wheel: scratch rust all paint painting blur; brake: rust many all paint painting blur; tire: .. replacement is required | Rear: — shock: after market oil leaks small; Swing Arm: scratch many rust; sprocket: after market; wheel: scratch many all paint painting blur; brake: rust all paint painting blur; tire: crack | Chassis: — main  frame: scratch many rust many all paint; down  tube: scratch rust many all paint . is . part wrinkle; stopper: dent; seat rail: all paint; step: scratch rust many all paint; stand: rust many . center lack of",
       "url": "https://auc.koscom-trade.com/bike-2039075727.htm"
+    },
+    {
+      "id": "kawasaki-w650-2040631745",
+      "make": "Kawasaki",
+      "model": "W650",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "EJ650A-031496",
+      "mileage": 64186,
+      "price": 150000,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2040631745",
+      "engine": 0,
+      "status": "available",
+      "photos": [],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/311620270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/311620270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2040631745.htm"
     },
     {
       "id": "kawasaki-vulcan400-2039070417",
@@ -12005,6 +12223,71 @@
       "url": "https://auc.koscom-trade.com/bike-2039076145.htm"
     },
     {
+      "id": "suzuki-inazuma-400-2039067142",
+      "make": "Suzuki",
+      "model": "INAZUMA 400",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "GK7BA-500486",
+      "mileage": 25390,
+      "price": 100000,
+      "currency": "JPY",
+      "condition": 4,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039067142",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthuf94OCVCt7yLC2386jiMv-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthuS7hABA9SS1g7HrtfuXZe-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthvv5vmAeFiDrKBnQPpGDbX-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthw93J9yTbIoTf75gbzSioG-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthwL1WUxxI9akJAKFxK4XBp-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthxnZaGwcexVMe6r5TUfCO9-7",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_010_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_010_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_010_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_010_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_050_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_050_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_050_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_050_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_030_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_030_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_030_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_030_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_020_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_020_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_020_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_020_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_040_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_040_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_040_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_040_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_060_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_060_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_060_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/771020270106_060_04.jpg",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mwzySstwTtthy1XosuQKXHdIA8ug5ri1R-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/771020270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/771020270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 4,
+        "frame": 4,
+        "engine": 4,
+        "electro": 3,
+        "exterior": 4,
+        "front": 3,
+        "rear": 4
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039067142.htm"
+    },
+    {
       "id": "suzuki-gsx-r1100-2039743369",
       "make": "Suzuki",
       "model": "GSX-R1100",
@@ -12187,6 +12470,39 @@
       "url": "https://auc.koscom-trade.com/bike-2039076340.htm"
     },
     {
+      "id": "suzuki-gsx1300r-hayabusa-2039965415",
+      "make": "Suzuki",
+      "model": "GSX1300R HAYABUSA",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "Unknown",
+      "mileage": 72236,
+      "price": 120000,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-08",
+      "auctionHouse": "BDS Kyushu",
+      "auctionLot": "2039965415",
+      "engine": 0,
+      "status": "available",
+      "photos": [],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270108/movie_engine/280020270108_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270108/movie_engine/280020270108_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039965415.htm"
+    },
+    {
       "id": "suzuki-tempter-2039077138",
       "make": "Suzuki",
       "model": "TEMPTER",
@@ -12283,6 +12599,71 @@
       },
       "inspectionNotes": "Engine: — engine: rust many .. defect large idling defect smoke; cover: rust; oil leaks: head large . each place; radiator: rust paint is peeling . fins dent many; cab: hose missing . | Electro: — key: 1 bend; meter: discoloration; turn signal: scratch discoloration; mirror: scratch many . lens paint is peeling; muffler: scratch rust many; exhaust pipe: scratch rust many discoloration | Exterior: — upper: scratch; under: scratch painting comming off; tanker: scratch dent small many . lock defect doesn't open. . cover rust paint is peeling; tail: scratch; front  fender: scratch small; screen: scratch cloudy | Front: — outer .: scratch rust; inner: rust; stem: rust many . top bridge scratch; steering wheel: rust; wheel: scratch many rust dirt; brake: rust; tire: crack replacement is required | Rear: — shock: rust after market oil leaks small; Swing Arm: scratch rust; sprocket: after market; wheel: scratch rust many discoloration; brake: dragging large rust; tire: crack replacement is required | Chassis: — main  frame: scratch many rust many discoloration; seat rail: rust; step: scratch rust shave; stand: rust",
       "url": "https://auc.koscom-trade.com/bike-2039075332.htm"
+    },
+    {
+      "id": "yamaha-fzs1000-feather-2039066679",
+      "make": "Yamaha",
+      "model": "FZS1000 FEATHER",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "Unknown",
+      "mileage": 55066,
+      "price": 50000,
+      "currency": "JPY",
+      "condition": 4,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039066679",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2YwxCfwDkbb4N2z1i2Qakhs-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2YxaAtiBYHAPew4GHo1lZub-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2YxNyH5ADe1AG1yn7KaxEGU-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2YyqwUQzhKqm8v44w7kJjTD-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2Yz4v9CxWgQ8yZxJVsuUZ7m-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2YzGtmowANfT1u3qkOF7Ej6-7",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_010_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_010_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_010_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_010_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_050_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_050_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_050_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_050_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_030_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_030_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_030_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_030_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_020_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_020_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_020_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_020_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_040_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_040_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_040_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_040_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_060_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_060_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_060_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/021220270106_060_04.jpg",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4mA8wvUKdTh2YAjrAavfjFErYx7KaPijvO-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/021220270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/021220270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 4,
+        "frame": 4,
+        "engine": 4,
+        "electro": 4,
+        "exterior": 4,
+        "front": 4,
+        "rear": 4
+      },
+      "inspectionNotes": "Engine: — engine: rust many paint is peeling smoke small; cover: scratch many rust paint .; radiator: rust large paint . paint is peeling . cover scratch; cab: rust many | Electro: — key: 2; meter: scratch . inside painting comming off; turn signal: scratch many; light: scratch . inside after market . the switch is defective; mirror: scratch many; muffler: scratch dent shave; exhaust pipe: scratch dent rust many | Exterior: — upper: scratch many paint . crack large; side: scratch; tanker: scratch many dent rust paint .. pad attaching; seat: . change small cracks; tail: scratch many paint .. tab crack . bar scratch paint .; front  fender: scratch paint is peeling; screen: scratch | Front: — outer .: rust oil leaks; inner: rust many; stem: rust large . top bridge paint is peeling; steering wheel: scratch bend rust; wheel: scratch many rust many paint .; brake: rust; tire: .. crack replacement is required | Rear: — shock: rust many; Swing Arm: scratch rust; chain: rust . case scratch; wheel: scratch many rust many; brake: rust many . disk replacement is required; tire: .. crack replacement is required | Chassis: — main  frame: scratch rust; down  tube: scratch many rust; seat rail: scratch; step: rust many shave missing . small; stand: scratch rust many",
+      "url": "https://auc.koscom-trade.com/bike-2039066679.htm"
     },
     {
       "id": "yamaha-dragstar400-classic-2039070964",
@@ -12706,6 +13087,39 @@
       },
       "inspectionNotes": "Engine: — engine: rust large . on noise large; cover: scratch; oil leaks: each place; radiator: rust many; cab: rust | Electro: — key: 2; meter: rust many; turn signal: after market; light: rust after market; brake  lamp: scratch; mirror: scratch rust; muffler: scratch after market discoloration; exhaust pipe: rust large after market exhaust leakage | Exterior: — side: scratch; tanker: scratch many . inside rust many; seat: crack; tail: scratch many; front  fender: scratch; back  fender: scratch rust | Front: — outer .: rust; inner: scratch rust; stem: rust many; steering wheel: rust; wheel: scratch rust many; brake: rust many . master rust large | Rear: — shock: scratch rust many; Swing Arm: scratch rust many; wheel: rust many; brake: rust | Chassis: — main  frame: rust large; down  tube: rust large; seat rail: bend rust many; step: rust large scratch; stand: rust large",
       "url": "https://auc.koscom-trade.com/bike-2039068138.htm"
+    },
+    {
+      "id": "yamaha-dragstar400-2039076095",
+      "make": "Yamaha",
+      "model": "DRAGSTAR400",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "VH01J-004625",
+      "mileage": 0,
+      "price": 0,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039076095",
+      "engine": 0,
+      "status": "available",
+      "photos": [],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/050920270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/050920270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039076095.htm"
     },
     {
       "id": "yamaha-xj400spl-2039067143",
@@ -13148,6 +13562,71 @@
       "url": "https://auc.koscom-trade.com/bike-2039070768.htm"
     },
     {
+      "id": "yamaha-xjr400r-3-2039076144",
+      "make": "Yamaha",
+      "model": "XJR400R-3",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "RH02J-001373",
+      "mileage": 51828,
+      "price": 220000,
+      "currency": "JPY",
+      "condition": 4,
+      "auctionDate": "2027-01-06",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039076144",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIquWg8Agk2Gg3y9ZYawphpb-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIqvzelmeYy72u3DGnwGAWBU-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIqwccz9dD5vMVx9mMSQMBOD-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIqwPaMUchAVyn2D4cf1Yh2m-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIqxs01GaW8ljOw8JBBb0We6-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIqy68es0ADL6g1Cq1XllBqO-7",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_010_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_010_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_010_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_010_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_050_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_050_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_050_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_050_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_030_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_030_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_030_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_030_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_020_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_020_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_020_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_020_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_040_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_040_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_040_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_040_04.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_060_01.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_060_02.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_060_03.jpg",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/image_item/808420270106_060_04.jpg",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2t0ZRyT9P34xtarMrcMD4myityDLmTeIqyI6se9faaQHv87qjvxgDx-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/808420270106_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270106/movie_engine/808420270106_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 4,
+        "frame": 4,
+        "engine": 3,
+        "electro": 4,
+        "exterior": 4,
+        "front": 4,
+        "rear": 4
+      },
+      "inspectionNotes": "Engine: — engine: noise large rust many .. defect .. idling defect smoke; cover: scratch rust shave; radiator: rust many . fins dent; cab: rust many | Electro: — key: 1; meter: scratch rust . inside painting comming off discoloration; turn signal: rust large after market; light: rust many; brake  lamp: scratch; mirror: scratch rust after market; muffler: scratch large dent many; exhaust pipe: scratch rust many | Exterior: — side: scratch; tanker: dent large scratch modification defect; seat: worn large crack; tail: scratch; front  fender: scratch; back  fender: scratch | Front: — outer .: rust large sticker crack; inner: rust many painting comming off; stem: rust large; steering wheel: rust bend small; wheel: scratch many rust; brake: rust; tire: crack | Rear: — shock: rust after market; Swing Arm: scratch rust; chain: rust; wheel: scratch many rust many; brake: rust | Chassis: — main  frame: rust many; down  tube: scratch rust many; stopper: dent large bend; seat rail: scratch rust; step: scratch rust missing . small; stand: rust large bend",
+      "url": "https://auc.koscom-trade.com/bike-2039076144.htm"
+    },
+    {
       "id": "yamaha-dragstar400-2039076092",
       "make": "Yamaha",
       "model": "DRAGSTAR400",
@@ -13367,6 +13846,42 @@
       },
       "inspectionNotes": "Check listing for detailed inspection notes",
       "url": "https://auc.koscom-trade.com/bike-2039074396.htm"
+    },
+    {
+      "id": "yamaha-xjr400r-3-2039070814",
+      "make": "Yamaha",
+      "model": "XJR400R-3",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "RH02J-000851",
+      "mileage": 0,
+      "price": 0,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-08",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039070814",
+      "engine": 0,
+      "status": "available",
+      "photos": [
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4qaPTRK4dTYGKxDNCI8KvH1ksKZHgczOI841TNtOI-7",
+        "https://7.tru.ru/imgs/5f0XdSp9fSslbrxpVMYFNtvfTR5gAlb2xOB2ESqyKDUt4qaPTRK4dTYGKxDNCI8KwjYyeJEdFY2jcNsn4Z02r-7"
+      ],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270108/movie_engine/113420270108_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270108/movie_engine/113420270108_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039070814.htm"
     },
     {
       "id": "yamaha-xjr1300-2039074880",
@@ -13742,6 +14257,39 @@
       },
       "inspectionNotes": "Check listing for detailed inspection notes",
       "url": "https://auc.koscom-trade.com/bike-2039077080.htm"
+    },
+    {
+      "id": "yamaha-v-max-2039077079",
+      "make": "Yamaha",
+      "model": "V-MAX",
+      "year": 2001,
+      "hasTitle": true,
+      "vin": "Unknown",
+      "mileage": 64937,
+      "price": 0,
+      "currency": "JPY",
+      "condition": 0,
+      "auctionDate": "2027-01-15",
+      "auctionHouse": "BDS Kantou",
+      "auctionLot": "2039077079",
+      "engine": 0,
+      "status": "available",
+      "photos": [],
+      "videos": [
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270115/movie_engine/116520270115_r.mp4",
+        "https://bdsc.jupiter.ac/auctiondata/bds/disp/bds/20270115/movie_engine/116520270115_l.mp4"
+      ],
+      "conditionGrades": {
+        "general": 0,
+        "frame": 0,
+        "engine": 0,
+        "electro": 0,
+        "exterior": 0,
+        "front": 0,
+        "rear": 0
+      },
+      "inspectionNotes": "Check listing for detailed inspection notes",
+      "url": "https://auc.koscom-trade.com/bike-2039077079.htm"
     }
   ]
 }
